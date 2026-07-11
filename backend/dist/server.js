@@ -69,14 +69,14 @@ app.post('/api/upload-preview', upload.single('file'), (req, res) => {
 // 2. AI Extraction for a Single Batch
 app.post('/api/extract-batch', async (req, res) => {
     try {
-        const { records } = req.body;
+        const { records, apiKey } = req.body;
         if (!records || !Array.isArray(records)) {
             return res.status(400).json({ error: 'Records array is required.' });
         }
         if (records.length === 0) {
             return res.json({ leads: [], skipped: [] });
         }
-        const rawLeads = await (0, ai_1.extractLeadsBatch)(records);
+        const rawLeads = await (0, ai_1.extractLeadsBatch)(records, apiKey);
         const successLeads = [];
         const skippedLeads = [];
         rawLeads.forEach((lead, index) => {

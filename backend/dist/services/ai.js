@@ -19,10 +19,10 @@ const ALLOWED_DATA_SOURCES = [
     'varah_swamy',
     'sarjapur_plots',
 ];
-async function extractLeadsBatch(records) {
-    const apiKey = process.env.GEMINI_API_KEY;
+async function extractLeadsBatch(records, customApiKey) {
+    const apiKey = customApiKey || process.env.GEMINI_API_KEY;
     if (!apiKey) {
-        throw new Error('GEMINI_API_KEY environment variable is not defined.');
+        throw new Error('GEMINI_API_KEY environment variable is not defined, and no custom API key was provided.');
     }
     const prompt = `
 You are an expert CRM Data Extractor for GrowEasy CRM.

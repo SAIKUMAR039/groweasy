@@ -39,6 +39,7 @@ export default function Home() {
   const [isImportSuccess, setIsImportSuccess] = useState(false);
   const [sessionMapped, setSessionMapped] = useState(0);
   const [sessionSkipped, setSessionSkipped] = useState(0);
+  const [customApiKey, setCustomApiKey] = useState('');
 
   useEffect(() => {
     const stored = localStorage.getItem('theme');
@@ -46,6 +47,8 @@ export default function Home() {
       setTheme('dark');
       document.documentElement.classList.add('dark');
     }
+    const savedKey = localStorage.getItem('gemini_api_key') || '';
+    setCustomApiKey(savedKey);
   }, []);
 
   const toggleTheme = () => {
@@ -165,7 +168,10 @@ export default function Home() {
         const response = await fetch(`${BACKEND_URL}/api/extract-batch`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ records: batchRecords }),
+          body: JSON.stringify({ 
+            records: batchRecords,
+            apiKey: customApiKey || undefined
+          }),
         });
 
         if (!response.ok) {
@@ -301,8 +307,30 @@ export default function Home() {
           </div>
         </div>
 
-        <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-          <div className="nav-item" onClick={toggleTheme}>
+        <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: '0.75rem', padding: '0.75rem' }}>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+            <label style={{ fontSize: '0.7rem', fontWeight: 600, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.05em' }}>Gemini API Key (Optional)</label>
+            <input 
+              type="password" 
+              placeholder="AIzaSy..." 
+              value={customApiKey}
+              onChange={(e) => {
+                setCustomApiKey(e.target.value);
+                localStorage.setItem('gemini_api_key', e.target.value);
+              }}
+              style={{
+                width: '100%',
+                padding: '0.5rem',
+                fontSize: '0.8rem',
+                borderRadius: '0.375rem',
+                border: '1px solid var(--border-color, #e2e8f0)',
+                backgroundColor: 'var(--bg-main, #f1f5f9)',
+                color: 'var(--text-primary, #1e293b)',
+                outline: 'none',
+              }}
+            />
+          </div>
+          <div className="nav-item" onClick={toggleTheme} style={{ margin: 0 }}>
             <span>{theme === 'light' ? '🌙' : '☀️'}</span> {theme === 'light' ? 'Dark Mode' : 'Light Mode'}
           </div>
         </div>

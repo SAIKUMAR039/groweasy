@@ -39,10 +39,10 @@ const ALLOWED_DATA_SOURCES = [
   'sarjapur_plots',
 ];
 
-export async function extractLeadsBatch(records: any[]): Promise<GrowEasyLead[]> {
-  const apiKey = process.env.GEMINI_API_KEY;
+export async function extractLeadsBatch(records: any[], customApiKey?: string): Promise<GrowEasyLead[]> {
+  const apiKey = customApiKey || process.env.GEMINI_API_KEY;
   if (!apiKey) {
-    throw new Error('GEMINI_API_KEY environment variable is not defined.');
+    throw new Error('GEMINI_API_KEY environment variable is not defined, and no custom API key was provided.');
   }
 
   const prompt = `
