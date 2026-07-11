@@ -1,0 +1,5 @@
+created_time,full_name,email,phone_number,company_name,city,state,user_notes,campaign_name
+2026-05-13T14:20:48Z,John Doe,john.doe@example.com,+919876543210,GrowEasy,Mumbai,Maharashtra,Client is asking to reschedule demo,leads_on_demand
+2026-05-13T14:25:30Z,Sarah Johnson,sarah.johnson@example.com,+919876543211,Tech Solutions,Bangalore,Karnataka,"Person was busy, will try again next week",meridian_tower
+2026-05-13T14:30:15Z,Rajesh Patel,rajesh.patel@example.com,+919876543212,Startup Inc,Delhi,Delhi,Not interested in our services,eden_park
+2026-05-13T14:35:22Z,Priya Singh,priya.singh@example.com,+919876543213,Enterprise Corp,Pune,Maharashtra,"Deal closed, onboarding in progress",varah_swamy

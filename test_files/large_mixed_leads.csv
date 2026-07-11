@@ -1,0 +1,39 @@
+Created Date,Lead Name,Contact Email,Phone,Organization Name,City Location,State,Status Info,Campaign Name,Possession Timeline,Notes
+2026-06-25 10:15:30,Amit Sharma,amit.sharma@example.com,9876543210,Alpha Tech,Mumbai,Maharashtra,GOOD_LEAD_FOLLOW_UP,leads_on_demand,Ready to move,Client wants follow-up next Monday.
+2026-06-25 11:20:00,Ravi Kumar,ravi.kumar@example.com / ravi.work@example.com,+919876543211,Beta Corp,Bangalore,Karnataka,DID_NOT_CONNECT,meridian_tower,Under Construction,Busy when called.
+25/06/2026 12:30,Sania Mirza,sania.m@example.com,,Sports Inc,Hyderabad,Telangana,SALE_DONE,eden_park,Immediate,Paid booking advance.
+,Pooja Hegde,pooja@example.com,+91 98765 43212,Film Prod,Mumbai,,BAD_LEAD,varah_swamy,,Not interested.
+2026-06-26 09:00:15,John Smith,john.smith@example.com,+15551234567,US Tech,,California,GOOD_LEAD_FOLLOW_UP,sarjapur_plots,3 months,Relocating to Bangalore.
+2026-06-26 09:15:22,Invalid Lead,,,Missing Corp,Delhi,Delhi,,,Immediate,This row lacks contacts and should be skipped.
+2026-06-26 10:30:00,Sneha Reddy,sneha.reddy@example.com,9876543213,Reddy Labs,Hyderabad,Telangana,GOOD_LEAD_FOLLOW_UP,leads_on_demand,Immediate,Wants site visit.
+2026-06-26 11:00:00,Vikram Malhotra,vikram.m@example.com; vikram.work@example.com,+91-98765-43214,Malhotra Group,Pune,Maharashtra,DID_NOT_CONNECT,meridian_tower,,Will call back.
+2026-06-26 12:00:00,Deepak Hooda,deepak.h@example.com,9876543215,,Rohtak,Haryana,BAD_LEAD,eden_park,6 months,Budget constraint.
+2026-06-26 13:00:00,No Contacts Row,,,No Contacts Inc,Pune,Maharashtra,,varah_swamy,,This row lacks email/mobile. Should be skipped.
+2026-06-27 10:00:00,Karan Johar,karan@example.com,9876543216,Dharma,Mumbai,Maharashtra,SALE_DONE,sarjapur_plots,Ready,Booking done.
+2026-06-27 11:00:00,Ananya Panday,ananya@example.com,9876543217,,Mumbai,Maharashtra,GOOD_LEAD_FOLLOW_UP,leads_on_demand,1 year,Looking for 3BHK.
+2026-06-27 12:00:00,Vijay Deverakonda,vijay.d@example.com,9876543218,Rowdy Club,Hyderabad,Telangana,DID_NOT_CONNECT,meridian_tower,,Phone switched off.
+2026-06-27 13:00:00,Rashmika Mandanna,rashmika@example.com,9876543219,National Crush,,Karnataka,SALE_DONE,eden_park,Immediate,Onboarding.
+2026-06-27 14:00:00,All Empty Row,,,,,,,,,,This is an invalid row that should be skipped.
+2026-06-28 10:00:00,Kabir Singh,kabir.singh@example.com,9876543220,Preethi Clinic,Delhi,Delhi,BAD_LEAD,varah_swamy,,Anger issues.
+2026-06-28 11:00:00,Kiara Advani,kiara@example.com,9876543221,,Mumbai,Maharashtra,GOOD_LEAD_FOLLOW_UP,sarjapur_plots,Ready,Rescheduling.
+2026-06-28 12:00:00,Sid Malhotra,sid@example.com,9876543222,Shershaah,Delhi,Delhi,GOOD_LEAD_FOLLOW_UP,leads_on_demand,Immediate,Wants pricing.
+2026-06-28 13:00:00,Ranbir Kapoor,ranbir@example.com,9876543223,RK Studios,Mumbai,Maharashtra,SALE_DONE,meridian_tower,Ready,Rescheduled demo.
+2026-06-28 14:00:00,Alia Bhatt,alia.b@example.com,9876543224,Eternal Sunshine,Mumbai,Maharashtra,GOOD_LEAD_FOLLOW_UP,eden_park,,Follow-up in 2 days.
+2026-06-29 09:00:00,Varun Dhawan,varun.d@example.com,9876543225,Coolie No 1,Mumbai,Maharashtra,DID_NOT_CONNECT,varah_swamy,3 months,No response.
+2026-06-29 10:00:00,Sara Ali Khan,sara@example.com,9876543226,Pataudi Inc,Delhi,Delhi,BAD_LEAD,sarjapur_plots,Immediate,Not interested.
+2026-06-29 11:00:00,Kartik Aaryan,kartik@example.com,9876543227,Bhool Bhulaiyaa,Gwalior,Madhya Pradesh,GOOD_LEAD_FOLLOW_UP,leads_on_demand,,Wants floor plans.
+2026-06-29 12:00:00,Kriti Sanon,kriti@example.com,9876543228,Mimi Corp,Noida,Uttar Pradesh,SALE_DONE,meridian_tower,Ready,Deal closed.
+2026-06-29 13:00:00,Ayushmann Khurrana,ayushmann@example.com,9876543229,Dream Girl,Chandigarh,Punjab,GOOD_LEAD_FOLLOW_UP,eden_park,,Wants discount.
+2026-06-29 14:00:00,Rajkummar Rao,rajkummar@example.com,9876543230,Stree Group,Gurgaon,Haryana,GOOD_LEAD_FOLLOW_UP,varah_swamy,6 months,Follow-up next week.
+2026-06-30 10:00:00,Shraddha Kapoor,shraddha@example.com,9876543231,Stree Group,Mumbai,Maharashtra,SALE_DONE,sarjapur_plots,Immediate,Closed booking.
+2026-06-30 11:00:00,Hrithik Roshan,hrithik@example.com,9876543232,Fighter,,Maharashtra,GOOD_LEAD_FOLLOW_UP,leads_on_demand,Ready,Looking for duplex.
+2026-06-30 12:00:00,Tiger Shroff,tiger@example.com,9876543233,Heropanti,Dehradun,Uttarakhand,DID_NOT_CONNECT,meridian_tower,,Wrong number.
+2026-06-30 13:00:00,Kriti Kharbanda,kriti.k@example.com,9876543234,,Delhi,Delhi,BAD_LEAD,eden_park,,No budget.
+2026-06-30 14:00:00,Pulkit Samrat,pulkit@example.com,9876543235,,Delhi,Delhi,GOOD_LEAD_FOLLOW_UP,varah_swamy,1 year,Looking for plot.
+2026-07-01 10:00:00,Ranveer Singh,ranveer@example.com,9876543236,Rocky Aur Rani,Mumbai,Maharashtra,SALE_DONE,sarjapur_plots,Immediate,Advance received.
+2026-07-01 11:00:00,Deepika Padukone,deepika@example.com,9876543237,Fighter,Bangalore,Karnataka,GOOD_LEAD_FOLLOW_UP,leads_on_demand,,Wants layout details.
+2026-07-01 12:00:00,Shah Rukh Khan,srk@example.com,9876543238,Red Chillies,Mumbai,Maharashtra,SALE_DONE,meridian_tower,Ready,Rescheduled next week.
+2026-07-01 13:00:00,Gauri Khan,gauri@example.com,9876543239,Design Studio,Mumbai,Maharashtra,GOOD_LEAD_FOLLOW_UP,eden_park,,Wants brochure.
+2026-07-01 14:00:00,Aryan Khan,aryan@example.com,9876543240,D'yavol,Mumbai,Maharashtra,DID_NOT_CONNECT,varah_swamy,,No response.
+2026-07-02 10:00:00,Suhana Khan,suhana@example.com,9876543241,Archies,,Maharashtra,GOOD_LEAD_FOLLOW_UP,sarjapur_plots,Ready,Rescheduled demo.
+2026-07-02 11:00:00,Abram Khan,,,Mannat,Mumbai,Maharashtra,,,Ready,This row has no contacts. Should be skipped.
