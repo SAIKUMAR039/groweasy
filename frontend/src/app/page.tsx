@@ -9,7 +9,7 @@ interface SkippedLead {
   reason: string;
 }
 
-const BACKEND_URL = process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:5000';
+const BACKEND_URL = (process.env.NEXT_PUBLIC_BACKEND_URL || 'http://localhost:5000').replace(/\/+$/, '');
 const BATCH_SIZE = 10;
 const MAX_RETRIES = 3;
 
