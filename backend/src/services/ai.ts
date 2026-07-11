@@ -91,6 +91,7 @@ Provide the output in a JSON object with a single root key "leads" containing an
       },
     ],
     generationConfig: {
+      maxOutputTokens: 8192,
       responseMimeType: 'application/json',
       responseSchema: {
         type: 'OBJECT',
